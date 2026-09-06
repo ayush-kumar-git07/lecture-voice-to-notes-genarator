@@ -1,0 +1,17 @@
+streamlit==1.46.1
+openai-whisper
+torch
+torchaudio
+transformers==4.46.3
+tokenizers==0.20.3
+sentencepiece
+accelerate
+pyannote.audio
+pydub
+soundfile
+python-docx
+reportlab
+fpdf2
+python-dotenv
+spacy
+nltk
