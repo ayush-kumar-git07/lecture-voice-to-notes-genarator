@@ -172,10 +172,11 @@ if result:
         st.subheader("Most Frequent Words")
 
         if word_frequency:
-            st.table({
-                "Word": [word for word, count in word_frequency],
-                "Frequency": [count for word, count in word_frequency]
-            })
+            # Render the word counts without loading Arrow's native table library.
+            rows = [f"| {word} | {count} |" for word, count in word_frequency]
+            st.markdown("\n".join(["| Word | Frequency |", "| :--- | ---: |", *rows]))
+        else:
+            st.info("No word counts available.")
 
     # ---------------------------
     # EXPORT FILES
